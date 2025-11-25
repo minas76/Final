@@ -1,0 +1,30 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#f0f4f8"/>
+  
+  <!-- Title: Financial Planning -->
+  <!-- Chart bars -->
+  <rect x="50" y="180" width="40" height="80" fill="#FF8C42"/>
+  <rect x="110" y="140" width="40" height="120" fill="#FFB380"/>
+  <rect x="170" y="100" width="40" height="160" fill="#FF8C42"/>
+  <rect x="230" y="120" width="40" height="140" fill="#FFB380"/>
+  <rect x="290" y="160" width="40" height="100" fill="#FF8C42"/>
+  
+  <!-- Grid lines -->
+  <line x1="30" y1="260" x2="330" y2="260" stroke="#ddd" stroke-width="2"/>
+  <line x1="30" y1="200" x2="330" y2="200" stroke="#ddd" stroke-width="1" opacity="0.5"/>
+  <line x1="30" y1="140" x2="330" y2="140" stroke="#ddd" stroke-width="1" opacity="0.5"/>
+  
+  <!-- Axis labels -->
+  <text x="35" y="290" font-size="12" fill="#666">Q1</text>
+  <text x="115" y="290" font-size="12" fill="#666">Q2</text>
+  <text x="175" y="290" font-size="12" fill="#666">Q3</text>
+  <text x="235" y="290" font-size="12" fill="#666">Q4</text>
+  <text x="295" y="290" font-size="12" fill="#666">Q5</text>
+  
+  <!-- Title -->
+  <text x="200" y="30" font-size="24" font-weight="bold" fill="#333" text-anchor="middle">Financial Planning</text>
+  
+  <!-- Decorative circle -->
+  <circle cx="350" cy="50" r="30" fill="#FF8C42" opacity="0.2"/>
+</svg>

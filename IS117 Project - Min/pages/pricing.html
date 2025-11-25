@@ -1,0 +1,255 @@
+<!-- DEVELOPER: Minwoo Choi, IS117-001, Fall 2025 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing & Package Plans - Choi Financial Consulting</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">Choi Financial Consulting</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About Me</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Services</a>
+                        <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+                            <li><a class="dropdown-item" href="services.html">All Services</a></li>
+                            <li><a class="dropdown-item" href="financial-consulting.html">Financial Consulting</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="pricing.html">Pricing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="interior-page">
+        <section class="hero-section">
+            <div class="container">
+                <h1>Pricing & Package Plans</h1>
+                <p>Choose a plan that best fits your financial consulting needs.</p>
+            </div>
+        </section>
+
+        <div class="container" style="padding: 3rem 0;">
+            <h2 class="page-title">Our Pricing Plans</h2>
+            <p style="text-align: center; margin-bottom: 3rem; font-size: 1.1rem; color: var(--text-light);">We offer flexible pricing plans designed to accommodate different needs and budgets. All plans include personalized service and ongoing support.</p>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="pricing-plan">
+                        <h3>Basic Plan</h3>
+                        <div class="price">$500</div>
+                        <p style="color: var(--text-light); margin-bottom: 1.5rem;"><strong>One-time consultation</strong> for personal finance guidance</p>
+                        <ul>
+                            <li>Initial financial assessment</li>
+                            <li>Budget review and recommendations</li>
+                            <li>Emergency fund planning</li>
+                            <li>Financial goal setting</li>
+                            <li>One follow-up consultation</li>
+                        </ul>
+                        <button class="btn">Choose Plan</button>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="pricing-plan" style="border-top: 4px solid #28a745; background-color: var(--primary-light); transform: scale(1.05);">
+                        <h3 style="color: var(--text-dark);">Premium Plan</h3>
+                        <div class="price" style="color: var(--text-dark);">$200/mo</div>
+                        <p style="color: var(--text-dark); margin-bottom: 1.5rem;"><strong>Monthly financial tracking</strong> and adjustment meetings</p>
+                        <ul style="color: var(--text-dark);">
+                            <li>Comprehensive financial plan</li>
+                            <li>Monthly check-in calls</li>
+                            <li>Investment portfolio review</li>
+                            <li>Tax optimization strategies</li>
+                            <li>Quarterly strategy adjustments</li>
+                        </ul>
+                        <button class="btn" style="background-color: var(--primary-color); color: white;">Choose Plan</button>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="pricing-plan">
+                        <h3>Business Plan</h3>
+                        <div class="price">$500/mo</div>
+                        <p style="color: var(--text-light); margin-bottom: 1.5rem;"><strong>Comprehensive consulting</strong> for entrepreneurs and business owners</p>
+                        <ul>
+                            <li>Business financial analysis</li>
+                            <li>Cash flow optimization</li>
+                            <li>Tax planning for businesses</li>
+                            <li>Bi-weekly consultation calls</li>
+                            <li>Monthly financial reporting</li>
+                        </ul>
+                        <button class="btn">Choose Plan</button>
+                    </div>
+                </div>
+            </div>
+
+            <hr style="margin: 3rem 0;">
+
+            <h2 class="section-title" style="text-align: center;">Plan Comparison</h2>
+            
+            <div class="table-responsive" style="margin-bottom: 3rem;">
+                <table class="table table-bordered" style="margin-bottom: 0;">
+                    <thead style="background-color: var(--primary-color); color: white;">
+                        <tr>
+                            <th>Features</th>
+                            <th class="text-center">Basic</th>
+                            <th class="text-center">Premium</th>
+                            <th class="text-center">Business</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Initial Consultation</td>
+                            <td class="text-center"><i class="fas fa-check" style="color: #28a745;"></i></td>
+                            <td class="text-center"><i class="fas fa-check" style="color: #28a745;"></i></td>
+                            <td class="text-center"><i class="fas fa-check" style="color: #28a745;"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Personalized Financial Plan</td>
+                            <td class="text-center"><i class="fas fa-times" style="color: #dc3545;"></i></td>
+                            <td class="text-center"><i class="fas fa-check" style="color: #28a745;"></i></td>
+                            <td class="text-center"><i class="fas fa-check" style="color: #28a745;"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Monthly Check-ins</td>
+                            <td class="text-center"><i class="fas fa-times" style="color: #dc3545;"></i></td>
+                            <td class="text-center"><i class="fas fa-check" style="color: #28a745;"></i></td>
+                            <td class="text-center"><i class="fas fa-check" style="color: #28a745;"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Investment Management</td>
+                            <td class="text-center"><i class="fas fa-times" style="color: #dc3545;"></i></td>
+                            <td class="text-center"><i class="fas fa-check" style="color: #28a745;"></i></td>
+                            <td class="text-center"><i class="fas fa-check" style="color: #28a745;"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Tax Optimization</td>
+                            <td class="text-center"><i class="fas fa-times" style="color: #dc3545;"></i></td>
+                            <td class="text-center"><i class="fas fa-check" style="color: #28a745;"></i></td>
+                            <td class="text-center"><i class="fas fa-check" style="color: #28a745;"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Business Financial Support</td>
+                            <td class="text-center"><i class="fas fa-times" style="color: #dc3545;"></i></td>
+                            <td class="text-center"><i class="fas fa-times" style="color: #dc3545;"></i></td>
+                            <td class="text-center"><i class="fas fa-check" style="color: #28a745;"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Email Support</td>
+                            <td class="text-center"><i class="fas fa-check" style="color: #28a745;"></i></td>
+                            <td class="text-center"><i class="fas fa-check" style="color: #28a745;"></i></td>
+                            <td class="text-center"><i class="fas fa-check" style="color: #28a745;"></i></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-8">
+                    <h2 class="section-title">Pricing Details</h2>
+
+                    <div class="content-box">
+                        <h3>What's Included?</h3>
+                        <p><strong>All plans include:</strong></p>
+                        <ul style="margin-left: 2rem; color: var(--text-light);">
+                            <li>Professional financial analysis</li>
+                            <li>Personalized recommendations</li>
+                            <li>Comprehensive written reports</li>
+                            <li>Email support</li>
+                            <li>Access to financial planning tools</li>
+                        </ul>
+                    </div>
+
+                    <div class="content-box">
+                        <h3>How Billing Works</h3>
+                        <p>For one-time plans, payment is due upon completing the initial consultation. For monthly plans, billing occurs on the same date each month. We accept all major credit cards and offer flexible payment arrangements.</p>
+                    </div>
+
+                    <div class="content-box">
+                        <h3>Satisfaction Guarantee</h3>
+                        <p>We're confident in our services. If you're not satisfied with your initial consultation, we offer a 30-day money-back guarantee.</p>
+                    </div>
+
+                    <div class="content-box">
+                        <h3>Custom Plans</h3>
+                        <p>If none of our standard plans fit your needs, we offer custom packages tailored to your specific situation. Contact us to discuss a customized plan.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="content-box" style="background-color: var(--primary-color); color: white; border-left: none;">
+                        <h3 style="color: white;"><i class="fas fa-question-circle"></i> Questions About Pricing?</h3>
+                        <p>Our team is happy to help you choose the right plan for your needs. Contact us for more information or to discuss custom options.</p>
+                        <a href="contact.html" class="btn btn-light">Contact Us</a>
+                    </div>
+
+                    <div class="content-box">
+                        <h3>Why Our Pricing?</h3>
+                        <ul style="color: var(--text-light);">
+                            <li>✓ Transparent pricing</li>
+                            <li>✓ No hidden fees</li>
+                            <li>✓ Flexible payment options</li>
+                            <li>✓ Expert value</li>
+                            <li>✓ Proven results</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h5>About Us</h5>
+                    <p>Choi Financial Consulting provides expert financial advice to help you take control of your financial future with trust and transparency.</p>
+                </div>
+                <div class="footer-section">
+                    <h5>Quick Links</h5>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h5>Contact Info</h5>
+                    <p>Email: choiconsulting@gmail.com</p>
+                    <p>Phone: (973) 567-0774</p>
+                    <p>Hours: Mon-Fri, 9AM-5PM</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Choi Financial Consulting. All Rights Reserved.</p>
+                <p><a href="#" style="color: #FFB380; text-decoration: none;">Terms of Use</a> | <a href="#" style="color: #FFB380; text-decoration: none;">Privacy Policy</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

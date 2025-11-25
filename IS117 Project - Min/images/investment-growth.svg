@@ -1,0 +1,43 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#f0f4f8"/>
+  
+  <!-- Title: Investment Growth -->
+  <!-- Trending line chart -->
+  <polyline points="50,220 110,180 170,160 230,120 290,80" stroke="#FF8C42" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Area under line -->
+  <polygon points="50,220 110,180 170,160 230,120 290,80 290,260 230,260 170,260 110,260 50,260" fill="#FFB380" opacity="0.2"/>
+  
+  <!-- Grid -->
+  <line x1="30" y1="260" x2="330" y2="260" stroke="#ddd" stroke-width="2"/>
+  <line x1="30" y1="200" x2="330" y2="200" stroke="#ddd" stroke-width="1" opacity="0.5"/>
+  <line x1="30" y1="140" x2="330" y2="140" stroke="#ddd" stroke-width="1" opacity="0.5"/>
+  <line x1="30" y1="80" x2="330" y2="80" stroke="#ddd" stroke-width="1" opacity="0.5"/>
+  
+  <!-- Data points -->
+  <circle cx="50" cy="220" r="5" fill="#FF8C42"/>
+  <circle cx="110" cy="180" r="5" fill="#FF8C42"/>
+  <circle cx="170" cy="160" r="5" fill="#FF8C42"/>
+  <circle cx="230" cy="120" r="5" fill="#FF8C42"/>
+  <circle cx="290" cy="80" r="5" fill="#FF8C42"/>
+  
+  <!-- Y-axis labels -->
+  <text x="15" y="270" font-size="11" fill="#666">0%</text>
+  <text x="8" y="210" font-size="11" fill="#666">25%</text>
+  <text x="8" y="150" font-size="11" fill="#666">50%</text>
+  <text x="8" y="90" font-size="11" fill="#666">75%</text>
+  
+  <!-- X-axis labels -->
+  <text x="35" y="285" font-size="11" fill="#666">Year 1</text>
+  <text x="95" y="285" font-size="11" fill="#666">Year 2</text>
+  <text x="155" y="285" font-size="11" fill="#666">Year 3</text>
+  <text x="215" y="285" font-size="11" fill="#666">Year 4</text>
+  <text x="275" y="285" font-size="11" fill="#666">Year 5</text>
+  
+  <!-- Title -->
+  <text x="200" y="30" font-size="24" font-weight="bold" fill="#333" text-anchor="middle">Investment Growth</text>
+  
+  <!-- Arrow showing growth -->
+  <path d="M 320 120 L 340 100 L 335 80" stroke="#FF8C42" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>
